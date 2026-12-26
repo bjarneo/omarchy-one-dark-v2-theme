@@ -2,9 +2,7 @@
 
 This dark theme pairs the One Dark palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Meridian, Viaduct, Headwind, Freight](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Meridian, Viaduct, Headwind, Freight](screenshots/gallery.webp)
 
 ## Install
 
